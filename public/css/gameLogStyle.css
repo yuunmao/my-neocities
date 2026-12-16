@@ -100,7 +100,7 @@ footer {
 .return {
     position: relative;
     display: inline-block;
-    color: var(--white-color);
+    color: var(--black-color);
     text-align: center;
 }
 
