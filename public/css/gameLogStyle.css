@@ -88,14 +88,6 @@ sup {
     list-style-type: none;
 }
 
-footer {
-    position: fixed;
-    bottom: 0;
-    width: 100%;
-    height: 3rem;
-    text-align: center;
-}
-
 /*** GO HOME STYLING ***/
 footer {
     position: fixed;
