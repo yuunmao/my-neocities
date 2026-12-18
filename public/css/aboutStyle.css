@@ -1,0 +1,142 @@
+:root {
+    --background-image: url("/assets/3cloud5.jpg");
+    --white-color: rgb(249, 250, 251);
+    --black-color: rgb(8, 8, 8);
+    --font-family: 'MS Gothic', sans-serif;
+    --header-font: 'NSimSun', monospace;
+    --font-size: 13px;
+    --border-size: 3px;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    font-family: var(--header-font);
+}
+
+a {
+    color: var(--black-color);
+    text-decoration: none;
+}
+
+body {
+    display: flex;
+    background: var(--background-image) repeat;
+    width: 100vw;
+    height: 100vh;
+    color: var(--black-color);
+    font-family: var(--font-family);
+    font-size: var(--font-size);
+}
+
+.container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    width: 80%;
+    max-width: 1100px;
+    height: 75%;
+    margin: auto;
+    overflow: hidden;
+}
+
+#avatar {
+    margin: 0 auto;
+    height: 75%;
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 1;
+}
+
+.id-card {
+    width: 400px;
+    height: fit-content;
+    float: right;
+}
+
+.status {
+    margin: 0 auto;
+    width: fit-content;
+}
+
+.id-card,
+.status {
+    padding: 1rem;
+    border: double var(--black-color) var(--border-size);
+    background-color: rgb(249, 250, 251, 0.5);
+}
+
+.lists {
+    display: inline-block;
+    margin-top: 2rem;
+}
+
+details>summary {
+    background-color: rgb(249, 250, 251, 0.9);
+    border: solid var(--black-color) 1px;
+    border-radius: 5px;
+    padding: 0.5rem;
+}
+
+details>ul {
+    padding: 1rem;
+    list-style-type: circle;
+    list-style-position: inside;
+}
+
+.stamps {
+    width: 100%;
+    margin-top: 3rem;
+}
+
+.stamps img {
+    height: 56px;
+    width: 99px;
+}
+
+.status {
+    margin: 2rem 0;
+}
+
+.bookshelf {
+    float: right;
+}
+
+.bookshelf img {
+    width: 75px;
+    height: auto;
+}
+
+.status {
+    margin-left: 25%;
+}
+
+/*** GO HOME STYLING ***/
+footer {
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+    height: 3rem;
+    text-align: center;
+}
+
+.return {
+    position: relative;
+    display: inline-block;
+    color: var(--black-color);
+    text-align: center;
+}
+
+.return:hover {
+    text-decoration: underline;
+}
