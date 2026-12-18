@@ -66,11 +66,6 @@ h6 {
     font-family: var(--header-font);
 }
 
-a {
-    color: var(--white-color);
-    text-decoration: underline;
-}
-
 /*** NAV BAR STYLING ***/
 .mascot {
     width: 80%;
@@ -194,71 +189,6 @@ a {
     padding: 10px 0px;
 }
 
-/*** ABOUT PAGE ***/
-.id-card {
-    display: flex;
-    width: 475px;
-    height: 200px;
-    gap: 1rem;
-    flex-shrink: 0;
-    margin-bottom: 1rem;
-}
-
-.id-card,
-.current-status {
-    border: var(--border-size) double var(--white-color);
-    padding: 1rem;
-}
-
-figure img {
-    width: 150px;
-    height: 150px;
-}
-
-figcaption {
-    text-align: center;
-    font-size: smaller;
-}
-
-.biodata {
-    align-content: center;
-}
-
-.col1 {
-    width: 40%;
-    max-width: 400px;
-    height: 100%;
-}
-
-.current-status {
-    width: 100%;
-    height: fit-content;
-    margin-bottom: 1rem;
-}
-
-sub {
-    float: right;
-}
-
-.stamps {
-    width: 100%;
-}
-
-.stamps img {
-    height: 56px;
-    width: 99px;
-}
-
-.bookshelf img {
-    width: 100px;
-    height: 150px;
-}
-
-.abtText,
-.bookshelf {
-    margin-top: 1rem;
-}
-
 /*** SITEMAP STYLING ***/
 .mapbox {
     height: 100%;
@@ -266,6 +196,11 @@ sub {
     padding: 2rem;
     margin: 0 auto;
     overflow: auto;
+}
+
+.mapbox a {
+    color: var(--white-color);
+    text-decoration: underline;
 }
 
 .mapbox a:hover {
