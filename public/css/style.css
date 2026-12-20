@@ -66,6 +66,10 @@ h6 {
     font-family: var(--header-font);
 }
 
+a {
+    color: var(--white-color);
+}
+
 /*** NAV BAR STYLING ***/
 .mascot {
     width: 80%;
@@ -220,11 +224,9 @@ footer {
     text-align: center;
 }
 
-.return {
-    position: relative;
-    display: inline-block;
+.return a {
     color: var(--white-color);
-    text-align: center;
+    text-decoration: none;
 }
 
 .return:hover {

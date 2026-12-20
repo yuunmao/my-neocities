@@ -130,11 +130,9 @@ footer {
     text-align: center;
 }
 
-.return {
-    position: relative;
-    display: inline-block;
+.return a {
     color: var(--black-color);
-    text-align: center;
+    text-decoration: none;
 }
 
 .return:hover {
