@@ -203,7 +203,8 @@ a {
     overflow: auto;
 }
 
-.mapbox a:hover {
+.mapbox a:hover,
+.credits a:hover {
     font-style: italic;
 }
 
