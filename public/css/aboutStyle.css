@@ -65,8 +65,8 @@ body {
 }
 
 .status {
-    margin: 0 auto;
     width: fit-content;
+    margin: 2rem auto;
 }
 
 .id-card,
@@ -104,10 +104,6 @@ details>ul {
     width: 99px;
 }
 
-.status {
-    margin: 2rem 0;
-}
-
 .bookshelf {
     float: right;
 }
@@ -117,8 +113,9 @@ details>ul {
     height: auto;
 }
 
-.status {
-    margin-left: 25%;
+.id-card img:hover,
+.bookshelf img:hover {
+    transform: scale(1.1);
 }
 
 /*** GO HOME STYLING ***/
